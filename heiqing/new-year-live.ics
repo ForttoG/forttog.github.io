@@ -1,8 +1,9 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Black Sunny//New Year Live 2026//CN
+PRODID:-//HEIQING//New Year Live 2026//CN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
+SEQUENCE:1
 UID:blacksunny-20261220@forttog.github.io
 DTSTAMP:20261215T150000Z
 DTSTART:20261220T113000Z
@@ -10,6 +11,6 @@ DTEND:20261220T130000Z
 SUMMARY:星落黑晴 · 新年歌会
 LOCATION:四川师范大学成龙校区第一教学楼 C102
 DESCRIPTION:四川师范大学黑晴 & codesky 动漫社主办。
-URL:https://forttog.github.io/blacksunny/
+URL:https://forttog.github.io/heiqing/new-year/
 END:VEVENT
 END:VCALENDAR
